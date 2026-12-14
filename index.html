@@ -67,6 +67,8 @@ h1{font-size:min(10vw,60px);font-weight:900;letter-spacing:min(.6vw,5px);white-s
 #mult.long{font-size:14px;letter-spacing:1px}
 #tflash{position:fixed;inset:0;pointer-events:none;opacity:0;background:radial-gradient(circle at 50% 62%,rgba(255,255,255,.85),var(--tc,#fff) 28%,transparent 75%);mix-blend-mode:screen}#tflash.go{animation:fl .8s ease-out}
 #redflash{position:fixed;inset:0;pointer-events:none;opacity:0;background:radial-gradient(circle,rgba(255,0,30,.15) 20%,rgba(255,0,30,.8));box-shadow:inset 0 0 120px 40px #ff0022}#redflash.go{animation:fl .9s ease-out}
+#bpulse{position:fixed;inset:0;pointer-events:none;opacity:0;will-change:opacity;background:radial-gradient(ellipse at 50% 55%,rgba(255,255,255,0) 38%,rgba(255,255,255,.10) 62%,rgba(255,255,255,.42) 100%)}
+#bdots{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 38px);transform:translateX(-50%);display:flex;gap:14px;opacity:0;transition:opacity .4s;pointer-events:none}#bdots.show{opacity:1}#bdots i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.22);transition:transform .08s,background .08s}#bdots i.on{background:#fff;transform:scale(1.6);box-shadow:0 0 12px #fff}
 #pflash{position:fixed;inset:0;pointer-events:none;opacity:0;background:radial-gradient(circle at 50% 55%,rgba(255,255,255,.6),rgba(255,255,255,0) 70%);mix-blend-mode:screen}
 #elwave{position:fixed;left:50%;top:62%;width:40px;height:40px;margin:-20px 0 0 -20px;border-radius:50%;pointer-events:none;opacity:0;box-shadow:0 0 0 6px var(--ec,#fff),0 0 60px 30px var(--ec,#fff),inset 0 0 40px 10px var(--ec,#fff)}#elwave.go{animation:ew 1.4s ease-out}@keyframes ew{0%{opacity:1;transform:scale(.5)}100%{opacity:0;transform:scale(40)}}
 #badges{position:fixed;inset:0;pointer-events:none;overflow:hidden}
@@ -82,7 +84,7 @@ h1{font-size:min(10vw,60px);font-weight:900;letter-spacing:min(.6vw,5px);white-s
 <script>if('serviceWorker' in navigator&&location.hostname!=='appassets.androidplatform.net'&&(location.protocol==='https:'||location.hostname==='localhost'||location.hostname==='127.0.0.1')&&!/[?&]nosw/.test(location.search)){addEventListener('load',function(){navigator.serviceWorker.register('./sw.js').catch(function(){});});}</script>
 </head><body>
 <canvas id="c"></canvas>
-<div id="vign"></div><div id="edge"></div><div id="aurora"></div><div id="fever"></div><div id="flash"></div><div id="tflash"></div><div id="redflash"></div><div id="pflash"></div><div id="elwave"></div><div id="badges"></div><div id="big"></div>
+<div id="vign"></div><div id="edge"></div><div id="aurora"></div><div id="fever"></div><div id="flash"></div><div id="tflash"></div><div id="redflash"></div><div id="pflash"></div><div id="bpulse"></div><div id="bdots"><i></i><i></i><i></i><i></i></div><div id="elwave"></div><div id="badges"></div><div id="big"></div>
 <svg id="cm" viewBox="0 0 100 100"><g transform="rotate(-90 50 50)"><circle id="cmT" cx="50" cy="50" r="42" pathLength="100"/><circle id="cmG" cx="50" cy="50" r="42" pathLength="100"/><circle id="cmF" cx="50" cy="50" r="42" pathLength="100"/></g></svg>
 <div id="hud">
  <div id="top">
